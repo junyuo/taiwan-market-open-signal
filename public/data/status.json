@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T04:22:31.588Z",
+  "lastUpdated": "2026-11-30T08:50:50.553Z",
   "lastSuccessfulUpdate": "2026-11-26T08:56:35.435Z",
   "status": "degraded",
   "successCount": 15,
@@ -18,7 +18,7 @@
       "status": "ok",
       "successCount": 15,
       "failedCount": 0,
-      "lastCheckedAt": "2026-11-30T04:22:31.588Z",
+      "lastCheckedAt": "2026-11-30T08:50:50.553Z",
       "message": "15 項指標皆取得回應"
     },
     {
@@ -27,7 +27,7 @@
       "status": "degraded",
       "successCount": 1,
       "failedCount": 0,
-      "lastCheckedAt": "2026-11-30T04:22:31.588Z",
+      "lastCheckedAt": "2026-11-30T08:50:50.553Z",
       "message": "FRED 觀測值超過 3 日"
     }
   ]
