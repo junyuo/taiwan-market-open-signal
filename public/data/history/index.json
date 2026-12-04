@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T01:19:52.784Z",
+  "generatedAt": "2026-12-04T01:31:14.671Z",
   "entries": [
     {
       "date": "2026-12-04",
-      "generatedAt": "2026-12-04T01:19:52.784Z",
+      "generatedAt": "2026-12-04T01:31:14.671Z",
       "signal": {
         "label": "震盪",
         "score": 1,
@@ -11,10 +11,10 @@
       },
       "dataQuality": {
         "status": "ok",
-        "successCount": 15,
+        "successCount": 14,
         "failedCount": 0,
-        "staleCount": 0,
-        "fallbackCount": 0,
+        "staleCount": 1,
+        "fallbackCount": 1,
         "coreSuccessRate": 1
       }
     },
