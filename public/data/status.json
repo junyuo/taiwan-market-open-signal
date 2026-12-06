@@ -1,20 +1,25 @@
 {
-  "lastUpdated": "2026-12-05T08:30:30.356Z",
+  "lastUpdated": "2026-12-06T04:07:05.681Z",
   "lastSuccessfulUpdate": "2026-12-05T08:30:30.356Z",
-  "status": "ok",
-  "successCount": 12,
+  "status": "degraded",
+  "successCount": 10,
   "failedCount": 0,
-  "staleCount": 3,
-  "fallbackCount": 3,
+  "staleCount": 5,
+  "fallbackCount": 5,
   "coreSuccessRate": 0.8571428571428571,
   "errors": [],
   "warnings": [
-    "USD/TWD: stale (32.5 小時)",
-    "WTI 原油: stale (27.5 小時)",
-    "黃金: stale (27.5 小時)",
+    "USD/TWD: stale (52.1 小時)",
+    "WTI 原油: stale (47.1 小時)",
+    "黃金: stale (47.1 小時)",
+    "日經 225: stale (52.1 小時)",
+    "香港恆生: stale (50.6 小時)",
     "USD/TWD: 已保留 last-good 參考值",
     "WTI 原油: 已保留 last-good 參考值",
-    "黃金: 已保留 last-good 參考值"
+    "黃金: 已保留 last-good 參考值",
+    "日經 225: 已保留 last-good 參考值",
+    "香港恆生: 已保留 last-good 參考值",
+    "FRED: FRED 觀測值超過 3 日"
   ],
   "sources": [
     {
@@ -23,17 +28,17 @@
       "status": "ok",
       "successCount": 15,
       "failedCount": 0,
-      "lastCheckedAt": "2026-12-05T08:30:30.356Z",
+      "lastCheckedAt": "2026-12-06T04:07:05.681Z",
       "message": "15 項指標皆取得回應"
     },
     {
       "id": "fred",
       "name": "FRED DGS10",
-      "status": "ok",
+      "status": "degraded",
       "successCount": 1,
       "failedCount": 0,
-      "lastCheckedAt": "2026-12-05T08:30:30.356Z",
-      "message": "Yahoo 與 FRED 殖利率水準一致"
+      "lastCheckedAt": "2026-12-06T04:07:05.681Z",
+      "message": "FRED 觀測值超過 3 日"
     }
   ]
 }
