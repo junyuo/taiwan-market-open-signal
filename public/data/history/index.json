@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T04:22:52.333Z",
+  "generatedAt": "2026-12-07T08:45:28.360Z",
   "entries": [
     {
       "date": "2026-12-07",
-      "generatedAt": "2026-12-07T04:22:52.333Z",
+      "generatedAt": "2026-12-07T08:45:28.360Z",
       "signal": {
         "label": "明顯偏空",
-        "score": -10,
+        "score": -8,
         "bias": "strongly_bearish"
       },
       "dataQuality": {
