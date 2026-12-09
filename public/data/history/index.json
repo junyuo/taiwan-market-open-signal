@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-12-08T11:21:06.012Z",
+  "generatedAt": "2026-12-09T07:46:34.771Z",
   "entries": [
+    {
+      "date": "2026-12-09",
+      "generatedAt": "2026-12-09T07:46:34.771Z",
+      "signal": {
+        "label": "震盪",
+        "score": 1,
+        "bias": "neutral"
+      },
+      "dataQuality": {
+        "status": "ok",
+        "successCount": 15,
+        "failedCount": 0,
+        "staleCount": 0,
+        "fallbackCount": 0,
+        "coreSuccessRate": 1
+      }
+    },
     {
       "date": "2026-12-08",
       "generatedAt": "2026-12-08T11:21:06.012Z",
@@ -483,23 +500,6 @@
       "signal": {
         "label": "明顯偏多",
         "score": 7,
-        "bias": "strongly_bullish"
-      },
-      "dataQuality": {
-        "status": "degraded",
-        "successCount": 15,
-        "failedCount": 0,
-        "staleCount": 0,
-        "fallbackCount": 0,
-        "coreSuccessRate": 1
-      }
-    },
-    {
-      "date": "2026-11-09",
-      "generatedAt": "2026-11-09T07:15:40.523Z",
-      "signal": {
-        "label": "明顯偏多",
-        "score": 10,
         "bias": "strongly_bullish"
       },
       "dataQuality": {
