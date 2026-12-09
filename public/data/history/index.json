@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T07:46:34.771Z",
+  "generatedAt": "2026-12-09T11:50:27.474Z",
   "entries": [
     {
       "date": "2026-12-09",
-      "generatedAt": "2026-12-09T07:46:34.771Z",
+      "generatedAt": "2026-12-09T11:50:27.474Z",
       "signal": {
         "label": "震盪",
-        "score": 1,
+        "score": 0,
         "bias": "neutral"
       },
       "dataQuality": {
