@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-14T10:53:18.183Z",
+  "generatedAt": "2026-12-14T14:41:48.006Z",
   "entries": [
     {
       "date": "2026-12-14",
-      "generatedAt": "2026-12-14T10:53:18.183Z",
+      "generatedAt": "2026-12-14T14:41:48.006Z",
       "signal": {
-        "label": "明顯偏多",
-        "score": 8,
-        "bias": "strongly_bullish"
+        "label": "偏多",
+        "score": 5,
+        "bias": "bullish"
       },
       "dataQuality": {
         "status": "degraded",
