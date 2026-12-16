@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-16T10:14:14.513Z",
-  "lastSuccessfulUpdate": "2026-12-16T10:14:14.513Z",
+  "lastUpdated": "2026-12-16T11:51:33.561Z",
+  "lastSuccessfulUpdate": "2026-12-16T11:51:33.561Z",
   "status": "ok",
   "successCount": 15,
   "failedCount": 0,
@@ -16,7 +16,7 @@
       "status": "ok",
       "successCount": 15,
       "failedCount": 0,
-      "lastCheckedAt": "2026-12-16T10:14:14.513Z",
+      "lastCheckedAt": "2026-12-16T11:51:33.561Z",
       "message": "15 項指標皆取得回應"
     },
     {
@@ -25,7 +25,7 @@
       "status": "ok",
       "successCount": 1,
       "failedCount": 0,
-      "lastCheckedAt": "2026-12-16T10:14:14.513Z",
+      "lastCheckedAt": "2026-12-16T11:51:33.561Z",
       "message": "Yahoo 與 FRED 殖利率水準一致"
     }
   ]
