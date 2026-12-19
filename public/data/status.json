@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-19T02:24:32.947Z",
-  "lastSuccessfulUpdate": "2026-12-19T02:24:32.947Z",
+  "lastUpdated": "2026-12-19T05:35:40.603Z",
+  "lastSuccessfulUpdate": "2026-12-19T05:35:40.603Z",
   "status": "ok",
   "successCount": 13,
   "failedCount": 0,
@@ -9,10 +9,10 @@
   "coreSuccessRate": 1,
   "errors": [],
   "warnings": [
-    "日經 225: stale (50.4 小時)",
-    "香港恆生: stale (48.9 小時)",
-    "日經 225: 已保留 last-good 參考值",
-    "香港恆生: 已保留 last-good 參考值"
+    "WTI 原油: stale (24.6 小時)",
+    "黃金: stale (24.6 小時)",
+    "WTI 原油: 已保留 last-good 參考值",
+    "黃金: 已保留 last-good 參考值"
   ],
   "sources": [
     {
@@ -21,7 +21,7 @@
       "status": "ok",
       "successCount": 15,
       "failedCount": 0,
-      "lastCheckedAt": "2026-12-19T02:24:32.947Z",
+      "lastCheckedAt": "2026-12-19T05:35:40.603Z",
       "message": "15 項指標皆取得回應"
     },
     {
@@ -30,7 +30,7 @@
       "status": "ok",
       "successCount": 1,
       "failedCount": 0,
-      "lastCheckedAt": "2026-12-19T02:24:32.947Z",
+      "lastCheckedAt": "2026-12-19T05:35:40.603Z",
       "message": "Yahoo 與 FRED 殖利率水準一致"
     }
   ]
