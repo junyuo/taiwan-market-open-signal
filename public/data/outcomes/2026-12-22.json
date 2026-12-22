@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-22",
+  "retrievedAt": "2026-12-22T14:28:11.121Z",
+  "source": "TWSE MI_5MINS_HIST",
+  "signal": {
+    "generatedAt": "2026-12-22T07:05:49.161Z",
+    "label": "震盪",
+    "score": 0,
+    "bias": "neutral",
+    "direction": "neutral",
+    "qualityStatus": "degraded"
+  },
+  "market": {
+    "previousClose": 39520.69,
+    "open": 39224.14,
+    "high": 39538.62,
+    "low": 38549.58,
+    "close": 38667.49,
+    "openingGapPercent": -0.7503664536221533,
+    "closeReturnPercent": -2.1588691897838963
+  },
+  "actualDirection": "bearish",
+  "eligibility": "excluded",
+  "exclusionReason": "low_quality",
+  "hit": null
+}
