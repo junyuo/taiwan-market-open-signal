@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-12-21T06:28:11.967Z",
+  "generatedAt": "2026-12-22T04:00:19.237Z",
   "entries": [
+    {
+      "date": "2026-12-22",
+      "generatedAt": "2026-12-22T04:00:19.237Z",
+      "signal": {
+        "label": "震盪",
+        "score": 0,
+        "bias": "neutral"
+      },
+      "dataQuality": {
+        "status": "degraded",
+        "successCount": 15,
+        "failedCount": 0,
+        "staleCount": 0,
+        "fallbackCount": 0,
+        "coreSuccessRate": 1
+      }
+    },
     {
       "date": "2026-12-21",
       "generatedAt": "2026-12-21T06:28:11.967Z",
@@ -491,23 +508,6 @@
         "failedCount": 0,
         "staleCount": 5,
         "fallbackCount": 5,
-        "coreSuccessRate": 0.8571428571428571
-      }
-    },
-    {
-      "date": "2026-11-21",
-      "generatedAt": "2026-11-21T07:45:24.130Z",
-      "signal": {
-        "label": "明顯偏空",
-        "score": -9,
-        "bias": "strongly_bearish"
-      },
-      "dataQuality": {
-        "status": "ok",
-        "successCount": 12,
-        "failedCount": 0,
-        "staleCount": 3,
-        "fallbackCount": 3,
         "coreSuccessRate": 0.8571428571428571
       }
     }
