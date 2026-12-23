@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T14:28:11.121Z",
+  "generatedAt": "2026-12-23T14:11:40.120Z",
   "minimumSampleSize": 20,
   "eligibleCount": 23,
-  "excludedCount": 70,
+  "excludedCount": 71,
   "isPublished": true,
   "period": {
     "from": "2026-06-25",
-    "to": "2026-12-22"
+    "to": "2026-12-23"
   },
   "overall": {
     "hits": 22,
@@ -36,8 +36,8 @@
     },
     {
       "label": "震盪",
-      "count": 20,
-      "averageOpeningGapPercent": 0.06505220172045023
+      "count": 21,
+      "averageOpeningGapPercent": 0.06084612704499157
     },
     {
       "label": "偏空",
