@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-30T14:37:53.768Z",
+  "generatedAt": "2026-12-31T14:48:27.227Z",
   "minimumSampleSize": 20,
-  "eligibleCount": 24,
+  "eligibleCount": 25,
   "excludedCount": 73,
   "isPublished": true,
   "period": {
     "from": "2026-06-25",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
   },
   "overall": {
-    "hits": 23,
-    "total": 24,
-    "hitRate": 0.9583333333333334
+    "hits": 24,
+    "total": 25,
+    "hitRate": 0.96
   },
   "bullish": {
     "hits": 13,
@@ -19,9 +19,9 @@
     "hitRate": 1
   },
   "bearish": {
-    "hits": 10,
-    "total": 11,
-    "hitRate": 0.9090909090909091
+    "hits": 11,
+    "total": 12,
+    "hitRate": 0.9166666666666666
   },
   "bySignalLabel": [
     {
@@ -41,8 +41,8 @@
     },
     {
       "label": "偏空",
-      "count": 10,
-      "averageOpeningGapPercent": 0.04903218379120888
+      "count": 11,
+      "averageOpeningGapPercent": 0.004566338161443079
     },
     {
       "label": "明顯偏空",
