@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T07:02:43.270Z",
+  "generatedAt": "2026-12-31T07:28:25.136Z",
   "market": "TW",
   "signal": {
     "label": "偏空",
@@ -42,7 +42,7 @@
         "id": "usdtwd",
         "name": "USD/TWD",
         "score": 0,
-        "reason": "USD/TWD +0.17%，未達 ±0.3% 門檻"
+        "reason": "USD/TWD +0.30%，未達 ±0.3% 門檻"
       },
       {
         "id": "tnx",
@@ -69,7 +69,7 @@
       "source": "Yahoo Finance",
       "isScored": false,
       "scoreReason": "背景觀察指標，不納入總分",
-      "ageHours": 16.54535277777778
+      "ageHours": 16.97364888888889
     },
     {
       "id": "nasdaq",
@@ -87,7 +87,7 @@
       "source": "Yahoo Finance",
       "isScored": true,
       "scoreReason": "Nasdaq -0.83%，依區間規則計 -1 分",
-      "ageHours": 16.54535277777778
+      "ageHours": 16.97364888888889
     },
     {
       "id": "dow",
@@ -105,7 +105,7 @@
       "source": "Yahoo Finance",
       "isScored": false,
       "scoreReason": "背景觀察指標，不納入總分",
-      "ageHours": 16.54535277777778
+      "ageHours": 16.97364888888889
     },
     {
       "id": "sox",
@@ -123,7 +123,7 @@
       "source": "Yahoo Finance",
       "isScored": true,
       "scoreReason": "SOX -1.49%，依半導體權重計 -1 分",
-      "ageHours": 16.54535277777778
+      "ageHours": 16.97364888888889
     },
     {
       "id": "tsm",
@@ -141,7 +141,7 @@
       "source": "Yahoo Finance",
       "isScored": true,
       "scoreReason": "TSM ADR -0.35%，未達 ±1% 門檻",
-      "ageHours": 16.54535277777778
+      "ageHours": 16.97364888888889
     },
     {
       "id": "nvda",
@@ -159,7 +159,7 @@
       "source": "Yahoo Finance",
       "isScored": true,
       "scoreReason": "NVIDIA -2.46%，突破 ±1.5% 門檻",
-      "ageHours": 16.54535277777778
+      "ageHours": 16.97364888888889
     },
     {
       "id": "amd",
@@ -177,7 +177,7 @@
       "source": "Yahoo Finance",
       "isScored": false,
       "scoreReason": "背景觀察指標，不納入總分",
-      "ageHours": 16.54535277777778
+      "ageHours": 16.97364888888889
     },
     {
       "id": "asml",
@@ -195,7 +195,7 @@
       "source": "Yahoo Finance",
       "isScored": false,
       "scoreReason": "背景觀察指標，不納入總分",
-      "ageHours": 16.54535277777778
+      "ageHours": 16.97364888888889
     },
     {
       "id": "vix",
@@ -213,7 +213,7 @@
       "source": "Yahoo Finance",
       "isScored": true,
       "scoreReason": "VIX +8.17%，波動率變動超過 5%",
-      "ageHours": 23.04535277777778
+      "ageHours": 23.47364888888889
     },
     {
       "id": "tnx",
@@ -231,7 +231,7 @@
       "source": "Yahoo Finance",
       "isScored": true,
       "scoreReason": "美債殖利率 -0.16%，未達 ±2% 門檻",
-      "ageHours": 17.712019444444444,
+      "ageHours": 18.140315555555556,
       "verification": {
         "source": "FRED",
         "seriesId": "DGS10",
@@ -249,16 +249,16 @@
       "category": "RATE_FX",
       "core": true,
       "maxAgeHours": 24,
-      "price": 33.0620002746582,
-      "change": 0.055999755859375,
-      "changePercent": 0.16966537895883477,
+      "price": 33.10499954223633,
+      "change": 0.0989990234375,
+      "changePercent": 0.2999425010040654,
       "timestamp": "2026-12-31T00:00:00.000Z",
       "score": 0,
       "status": "ok",
       "source": "Yahoo Finance",
       "isScored": true,
-      "scoreReason": "USD/TWD +0.17%，未達 ±0.3% 門檻",
-      "ageHours": 7.045352777777778
+      "scoreReason": "USD/TWD +0.30%，未達 ±0.3% 門檻",
+      "ageHours": 7.473648888888889
     },
     {
       "id": "wti",
@@ -267,16 +267,16 @@
       "category": "COMMODITY",
       "core": false,
       "maxAgeHours": 24,
-      "price": 79.38999938964844,
-      "change": 3.029998779296875,
-      "changePercent": 3.9680444671003845,
+      "price": 79.72000122070312,
+      "change": 3.3600006103515625,
+      "changePercent": 4.400210297924057,
       "timestamp": "2026-12-31T05:00:00.000Z",
       "score": 0,
       "status": "ok",
       "source": "Yahoo Finance",
       "isScored": false,
       "scoreReason": "背景觀察指標，不納入總分",
-      "ageHours": 2.0453527777777776
+      "ageHours": 2.473648888888889
     },
     {
       "id": "gold",
@@ -285,16 +285,16 @@
       "category": "COMMODITY",
       "core": false,
       "maxAgeHours": 24,
-      "price": 3576.10009765625,
-      "change": 42.5,
-      "changePercent": 1.2027393826536625,
+      "price": 3581.39990234375,
+      "change": 47.7998046875,
+      "changePercent": 1.3527225313131623,
       "timestamp": "2026-12-31T05:00:00.000Z",
       "score": 0,
       "status": "ok",
       "source": "Yahoo Finance",
       "isScored": false,
       "scoreReason": "背景觀察指標，不納入總分",
-      "ageHours": 2.0453527777777776
+      "ageHours": 2.473648888888889
     },
     {
       "id": "nikkei",
@@ -312,7 +312,7 @@
       "source": "Yahoo Finance",
       "isScored": false,
       "scoreReason": "背景觀察指標，不納入總分",
-      "ageHours": 31.04535277777778
+      "ageHours": 31.47364888888889
     },
     {
       "id": "hsi",
@@ -330,7 +330,7 @@
       "source": "Yahoo Finance",
       "isScored": false,
       "scoreReason": "背景觀察指標，不納入總分",
-      "ageHours": 5.545352777777778
+      "ageHours": 5.973648888888889
     }
   ],
   "dataQuality": {
@@ -348,7 +348,7 @@
       "status": "ok",
       "successCount": 15,
       "failedCount": 0,
-      "lastCheckedAt": "2026-12-31T07:02:43.270Z",
+      "lastCheckedAt": "2026-12-31T07:28:25.136Z",
       "message": "15 項指標皆取得回應"
     },
     {
@@ -357,7 +357,7 @@
       "status": "ok",
       "successCount": 1,
       "failedCount": 0,
-      "lastCheckedAt": "2026-12-31T07:02:43.270Z",
+      "lastCheckedAt": "2026-12-31T07:28:25.136Z",
       "message": "Yahoo 與 FRED 殖利率水準一致"
     }
   ]
