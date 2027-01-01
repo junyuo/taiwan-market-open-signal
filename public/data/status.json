@@ -1,14 +1,19 @@
 {
-  "lastUpdated": "2026-12-31T07:28:25.136Z",
-  "lastSuccessfulUpdate": "2026-12-31T07:28:25.136Z",
+  "lastUpdated": "2027-01-01T03:52:59.811Z",
+  "lastSuccessfulUpdate": "2027-01-01T03:52:59.811Z",
   "status": "ok",
-  "successCount": 15,
+  "successCount": 13,
   "failedCount": 0,
-  "staleCount": 0,
-  "fallbackCount": 0,
-  "coreSuccessRate": 1,
+  "staleCount": 2,
+  "fallbackCount": 2,
+  "coreSuccessRate": 0.8571428571428571,
   "errors": [],
-  "warnings": [],
+  "warnings": [
+    "USD/TWD: stale (27.9 小時)",
+    "日經 225: stale (51.9 小時)",
+    "USD/TWD: 已保留 last-good 參考值",
+    "日經 225: 已保留 last-good 參考值"
+  ],
   "sources": [
     {
       "id": "yahoo",
@@ -16,7 +21,7 @@
       "status": "ok",
       "successCount": 15,
       "failedCount": 0,
-      "lastCheckedAt": "2026-12-31T07:28:25.136Z",
+      "lastCheckedAt": "2027-01-01T03:52:59.811Z",
       "message": "15 項指標皆取得回應"
     },
     {
@@ -25,7 +30,7 @@
       "status": "ok",
       "successCount": 1,
       "failedCount": 0,
-      "lastCheckedAt": "2026-12-31T07:28:25.136Z",
+      "lastCheckedAt": "2027-01-01T03:52:59.811Z",
       "message": "Yahoo 與 FRED 殖利率水準一致"
     }
   ]
