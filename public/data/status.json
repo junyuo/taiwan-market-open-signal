@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T03:33:41.904Z",
+  "lastUpdated": "2027-01-02T06:55:31.877Z",
   "lastSuccessfulUpdate": "2027-01-01T07:42:21.554Z",
   "status": "degraded",
   "successCount": 10,
@@ -9,11 +9,11 @@
   "coreSuccessRate": 0.8571428571428571,
   "errors": [],
   "warnings": [
-    "USD/TWD: stale (51.6 小時)",
-    "WTI 原油: stale (46.6 小時)",
-    "黃金: stale (46.6 小時)",
-    "日經 225: stale (75.6 小時)",
-    "香港恆生: stale (50.1 小時)",
+    "USD/TWD: stale (54.9 小時)",
+    "WTI 原油: stale (49.9 小時)",
+    "黃金: stale (49.9 小時)",
+    "日經 225: stale (78.9 小時)",
+    "香港恆生: stale (53.4 小時)",
     "USD/TWD: 已保留 last-good 參考值",
     "WTI 原油: 已保留 last-good 參考值",
     "黃金: 已保留 last-good 參考值",
@@ -28,7 +28,7 @@
       "status": "ok",
       "successCount": 15,
       "failedCount": 0,
-      "lastCheckedAt": "2027-01-02T03:33:41.904Z",
+      "lastCheckedAt": "2027-01-02T06:55:31.877Z",
       "message": "15 項指標皆取得回應"
     },
     {
@@ -37,7 +37,7 @@
       "status": "degraded",
       "successCount": 1,
       "failedCount": 0,
-      "lastCheckedAt": "2027-01-02T03:33:41.904Z",
+      "lastCheckedAt": "2027-01-02T06:55:31.877Z",
       "message": "FRED 觀測值超過 3 日"
     }
   ]
