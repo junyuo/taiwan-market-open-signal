@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2027-01-01T07:42:21.554Z",
+  "generatedAt": "2027-01-02T03:33:41.904Z",
   "entries": [
+    {
+      "date": "2027-01-02",
+      "generatedAt": "2027-01-02T03:33:41.904Z",
+      "signal": {
+        "label": "明顯偏空",
+        "score": -7,
+        "bias": "strongly_bearish"
+      },
+      "dataQuality": {
+        "status": "degraded",
+        "successCount": 10,
+        "failedCount": 0,
+        "staleCount": 5,
+        "fallbackCount": 5,
+        "coreSuccessRate": 0.8571428571428571
+      }
+    },
     {
       "date": "2027-01-01",
       "generatedAt": "2027-01-01T07:42:21.554Z",
@@ -487,23 +504,6 @@
       },
       "dataQuality": {
         "status": "ok",
-        "successCount": 15,
-        "failedCount": 0,
-        "staleCount": 0,
-        "fallbackCount": 0,
-        "coreSuccessRate": 1
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "generatedAt": "2026-12-01T16:42:15.145Z",
-      "signal": {
-        "label": "明顯偏多",
-        "score": 7,
-        "bias": "strongly_bullish"
-      },
-      "dataQuality": {
-        "status": "degraded",
         "successCount": 15,
         "failedCount": 0,
         "staleCount": 0,
